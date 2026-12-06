@@ -14,6 +14,13 @@ import os
 import sys
 from pathlib import Path
 from typing import Any, Dict, Optional
+
+# Load .env from project root automatically (no-op if already set via shell)
+try:
+    from dotenv import load_dotenv
+    load_dotenv(Path(__file__).resolve().parent.parent / ".env")
+except ImportError:
+    pass
 from unicodedata import category as unicode_category
 from urllib.parse import quote
 

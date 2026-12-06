@@ -1,1 +1,34 @@
-{"name":"neurowrite-ai-frontend","private":true,"version":"0.0.0","type":"module","scripts":{"dev":"vite","build":"vite build","lint":"eslint . --report-unused-disable-directives --max-warnings 0","preview":"vite preview"},"dependencies":{"@supabase/supabase-js":"^2.119.0","clsx":"^2.1.1","iconoir-react":"^7.12.1","motion":"^13.4.0","react":"^19.3.0","react-dom":"^19.3.0","react-router-dom":"^7.18.4","tailwind-merge":"^3.7.0"},"devDependencies":{"@eslint/js":"^10.0.1","@tailwindcss/postcss":"^4.3.3","@tailwindcss/vite":"^4.3.3","@vitejs/plugin-react":"^6.1.1","autoprefixer":"^10.6.1","eslint":"^10.15.0","eslint-plugin-react-hooks":"^7.1.1","eslint-plugin-react-refresh":"^0.5.8","globals":"^17.14.0","postcss":"^8.5.28","tailwindcss":"^4.3.3","vite":"^8.3.3"}}
+{
+  "name": "prism-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "lint": "eslint src e2e",
+    "format": "prettier --write src e2e *.js *.json index.html",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "test:production": "playwright test --config playwright.production.config.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^5.3.0",
+    "@fontsource/dm-mono": "^5.3.0",
+    "@supabase/supabase-js": "^2.119.1",
+    "zod": "^4.6.7",
+    "@tanstack/query-core": "5.108.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.1",
+    "eslint": "^10.15.0",
+    "globals": "^17.14.0",
+    "jsdom": "^31.0.1",
+    "msw": "^3.0.7",
+    "prettier": "^3.10.1",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.1"
+  }
+}
